@@ -18,7 +18,7 @@ Open http://127.0.0.1:8000.
 - `assets/css/portfolio.css` contains responsive styles.
 - `tests/html_test.py` checks navigation, local styles and project links.
 
-The page has no runtime dependencies or contact service. The résumé PDF is generated from `scripts/generate_resume.py` using ReportLab. The OD Next.js repository link can be added after publication. Review the résumé details before sharing it.
+The page has no runtime dependencies or contact service. The résumé PDF is generated from `scripts/generate_resume.py` using ReportLab. Review the résumé details before sharing it.
 
 ## Verification
 

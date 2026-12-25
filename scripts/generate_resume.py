@@ -44,7 +44,7 @@ entry("Full Stack In-House Intern | Velammal College of Engineering and Technolo
 section("Projects")
 entry("OD Management System | Next.js, React, Firebase",
       "Extended the on-duty workflow with role specific dashboards, sequential approvals and certificate uploads. "
-      "The Next.js version is a later local implementation; the public repository contains the earlier PHP version.")
+      "The Next.js version extends the earlier PHP implementation with Firebase services.")
 entry("Social Sphere | Java, JDK HTTP server",
       "Built a social application prototype with authentication, posts, groups and a feed ranked by follows, "
       "interests and interactions. Uses an in-memory store.")
